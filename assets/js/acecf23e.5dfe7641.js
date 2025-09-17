@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmy_docs=self.webpackChunkmy_docs||[]).push([[903],{1912:o=>{o.exports=JSON.parse('{"blogBasePath":"/education_portal_docs/blog","blogTitle":"Blog","authorsListPath":"/education_portal_docs/blog/authors"}')}}]);
